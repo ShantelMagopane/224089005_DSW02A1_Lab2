@@ -1,0 +1,38 @@
+body{
+    font-family: 'Comic Sans Ms';
+    font-size: medium;
+    border: 2px solid black;
+}
+
+.id{
+    background-color: yellow;
+    border: 2px solid black;
+    display: flex;
+}
+.class{
+    font-style: italic;
+    
+}
+.class span{
+    display: flex;
+    justify-content: flex-end;
+}
+#id span{
+    display: flex;
+    justify-content: flex-end;
+
+}
+#H{
+    width: 33.333%;
+    margin: auto;
+    text-align: right;
+    border: 2px solid black;
+}
+span{
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+}
+#id class{
+    display: flex;
+}
